@@ -12,7 +12,6 @@ import model.CargoClass;
 public class Checkpoint {
     private String reason;
 
-    // Метод возвращает true, если транспорт может пройти пункт контроля.
     public boolean Pass(Vehicle vehicle) {
         int maxDimensions;
         int maxWeight;
