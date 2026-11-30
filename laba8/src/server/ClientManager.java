@@ -22,7 +22,7 @@ public class ClientManager {
     }
 
     public synchronized void broadcast(String message) {
-        for (ClientHandler client : new ArrayList<>(clients)) client.send(message);
+        for (ClientHandler client : clients) client.send(message);
     }
 
     public synchronized void sendUserList() {

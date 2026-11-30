@@ -18,7 +18,9 @@ public class ClientHandler implements Runnable {
     }
 
     public String getName() { return name; }
+
     void setName(String name) { this.name = name; }
+    
     void send(String message) { if (output != null) output.println(message); }
 
     public void run() {
